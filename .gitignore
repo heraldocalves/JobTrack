@@ -1,0 +1,33 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Banco de dados
+*.db
+*.sqlite
+*.sqlite3
+
+# Dados pessoais
+curriculos/
+curriculos_backup/
+
+# Arquivos de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Arquivos temporários
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Configurações locais
+.vscode/
+.idea/
