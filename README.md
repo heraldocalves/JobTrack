@@ -32,23 +32,6 @@ Após a coleta, os dados passam por etapas de tratamento, padronização e remo�
 
 A aplicação permite consultar as vagas, acompanhar candidaturas e gerenciar currículos por meio de uma interface desenvolvida com Streamlit.
 
-## Capturas de tela
-
-### Dashboard
-![Dashboard](assets/dashboard.png)
-
-### Buscador de vagas
-![Buscador de vagas](assets/buscador.png)
-
-### Banco de vagas
-![Banco de vagas](assets/banco_vagas.png)
-
-### Candidaturas
-![Candidaturas](assets/candidaturas.png)
-
-### Currículos
-![Currículos](assets/curriculos.png)
-
 ## Estrutura do projeto
 
 ```text
